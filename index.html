@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linha do Tempo · Quinhentismo Brasileiro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <section id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <span class="hero-tag">MUSEU VIRTUAL</span>
+      <h1>Linha do Tempo do<br><span class="highlight">Quinhentismo</span> Brasileiro</h1>
+      <p class="subtitle">A formação da literatura brasileira entre os séculos XVI e XVII.</p>
+      <a href="#timeline" class="btn-jornada">
+        <span>Começar Jornada</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+    <div class="hero-scroll">
+      <span>Role para explorar</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="timeline-header">
+      <span class="section-tag">CRONOLOGIA</span>
+      <h2>Os Marcos do Quinhentismo</h2>
+      <p>Uma viagem pelos eventos que fundaram a literatura brasileira</p>
+    </div>
+    
+    <div class="timeline-container">
+      <div class="timeline-line" id="timelineLine"></div>
+
+      <!-- CARD 1 -->
+      <div class="timeline-card left" data-delay="0">
+        <div class="card-connector"></div>
+        <div class="card-inner">
+          <div class="card-image">
+            <img src="images/caravela.jpg" alt="Caravelas portuguesas">
+            <div class="card-image-overlay">
+              <span class="image-tag">Contexto</span>
+            </div>
+          </div>
+          <div class="card-text">
+            <span class="card-date">Antes de 1500</span>
+            <h3>Contexto das Navegações</h3>
+            <p>Grandes Navegações e a busca por novas rotas comerciais que culminariam no descobrimento do Brasil.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="timeline-card right" data-delay="100">
+        <div class="card-connector"></div>
+        <div class="card-inner">
+          <div class="card-image">
+            <img src="images/cabral.jpg" alt="Pedro Álvares Cabral">
+            <div class="card-image-overlay">
+              <span class="image-tag">Marco</span>
+            </div>
+          </div>
+          <div class="card-text">
+            <span class="card-date">22 de Abril de 1500</span>
+            <h3>Chegada de Cabral</h3>
+            <p>O descobrimento do Brasil por Pedro Álvares Cabral, um dos eventos mais marcantes da história colonial.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="timeline-card left" data-delay="200">
+        <div class="card-connector"></div>
+        <div class="card-inner">
+          <div class="card-image">
+            <img src="images/caminha.jpg" alt="Carta de Caminha">
+            <div class="card-image-overlay">
+              <span class="image-tag">Documento</span>
+            </div>
+          </div>
+          <div class="card-text">
+            <span class="card-date">1500</span>
+            <h3>Carta de Pero Vaz de Caminha</h3>
+            <p>O primeiro grande documento da Literatura de Informação, descrevendo as terras e os povos encontrados.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="timeline-card right" data-delay="300">
+        <div class="card-connector"></div>
+        <div class="card-inner">
+          <div class="card-image">
+            <img src="images/jesuitas.jpg" alt="Jesuítas">
+            <div class="card-image-overlay">
+              <span class="image-tag">Missão</span>
+            </div>
+          </div>
+          <div class="card-text">
+            <span class="card-date">1549</span>
+            <h3>Chegada dos Jesuítas</h3>
+            <p>O início da Literatura Jesuítica, com a missão de catequizar os povos indígenas e fundar escolas.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="timeline-card left" data-delay="400">
+        <div class="card-connector"></div>
+        <div class="card-inner">
+          <div class="card-image">
+            <img src="images/anchieta.jpg" alt="José de Anchieta">
+            <div class="card-image-overlay">
+              <span class="image-tag">Poeta</span>
+            </div>
+          </div>
+          <div class="card-text">
+            <span class="card-date">1550–1597</span>
+            <h3>José de Anchieta</h3>
+            <p>Poeta, missionário e autor de importantes obras religiosas, considerado um dos fundadores da literatura brasileira.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="timeline-card right" data-delay="500">
+        <div class="card-connector"></div>
+        <div class="card-inner">
+          <div class="card-image">
+            <img src="images/nobrega.jpg" alt="Manuel da Nóbrega">
+            <div class="card-image-overlay">
+              <span class="image-tag">Fundador</span>
+            </div>
+          </div>
+          <div class="card-text">
+            <span class="card-date">1517–1570</span>
+            <h3>Manuel da Nóbrega</h3>
+            <p>Fundador de missões religiosas e importante jesuíta, responsável pela organização da educação colonial.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 7 -->
+      <div class="timeline-card left" data-delay="600">
+        <div class="card-connector"></div>
+        <div class="card-inner">
+          <div class="card-image">
+            <img src="images/livros.jpg" alt="Livros antigos">
+            <div class="card-image-overlay">
+              <span class="image-tag">Características</span>
+            </div>
+          </div>
+          <div class="card-text">
+            <span class="card-date">Características</span>
+            <h3>O Quinhentismo</h3>
+            <ul class="feature-list">
+              <li>Literatura de Informação</li>
+              <li>Literatura Jesuítica</li>
+              <li>Catequização</li>
+              <li>Descrição da natureza</li>
+              <li>Relatos históricos</li>
+              <li>Visão europeia dos indígenas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 8 -->
+      <div class="timeline-card right" data-delay="700">
+        <div class="card-connector"></div>
+        <div class="card-inner">
+          <div class="card-image">
+            <img src="images/obras.jpg" alt="Obras antigas">
+            <div class="card-image-overlay">
+              <span class="image-tag">Obras</span>
+            </div>
+          </div>
+          <div class="card-text">
+            <span class="card-date">Obras Importantes</span>
+            <h3>Legado Literário</h3>
+            <ul class="works-list">
+              <li>Carta de Pero Vaz de Caminha</li>
+              <li>Auto de São Lourenço</li>
+              <li>Poema à Virgem</li>
+              <li>Gramática da Língua Mais Usada na Costa do Brasil</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 9 -->
+      <div class="timeline-card left" data-delay="800">
+        <div class="card-connector"></div>
+        <div class="card-inner">
+          <div class="card-image">
+            <img src="images/legado.jpg" alt="Mapa antigo">
+            <div class="card-image-overlay">
+              <span class="image-tag">Legado</span>
+            </div>
+          </div>
+          <div class="card-text">
+            <span class="card-date">Legado</span>
+            <h3>O Início da Literatura Brasileira</h3>
+            <p>O Quinhentismo marcou o início da literatura brasileira e registrou os primeiros contatos entre portugueses e povos indígenas, criando as bases da nossa identidade cultural.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="final">
+    <div class="final-bg"></div>
+    <div class="final-pattern"></div>
+    <div class="final-content">
+      <span class="section-tag">PATRIMÔNIO</span>
+      <h2>O início da <span class="highlight">Literatura Brasileira</span></h2>
+      <div class="final-divider"></div>
+      <p>A literatura do Quinhentismo é o alicerce da nossa identidade literária. Por meio de relatos de viajantes, cartas e peças catequéticas, os primeiros escritos em território brasileiro registraram o encontro de culturas, a natureza exuberante e o conflito entre o velho e o novo mundo. Um patrimônio que ecoa até hoje, inspirando gerações de escritores e leitores.</p>
+      <div class="final-quote">
+        <span class="quote-mark">"</span>
+        <p>O Quinhentismo é a semente da qual floresceu toda a literatura brasileira.</p>
+        <span class="quote-author">— Historiadores da Literatura</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="brand-icon">📜</span>
+        <span>Museu Virtual do Quinhentismo</span>
+      </div>
+      <p>Projeto educacional · Preservando a memória literária do Brasil</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
